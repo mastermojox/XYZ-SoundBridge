@@ -1,0 +1,6 @@
+{
+  "name": "XYZ SoundBridge",
+  "description": "معماری فوق‌سبک، شبیه‌ساز زنده و سورس‌کد کامل تبدیل گوشی اندروید به بلندگوی کامپیوتر ویندوز از طریق USB و Wi-Fi با کمترین تأخیر و پشتیبانی از هندزفری و ایرپاد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
